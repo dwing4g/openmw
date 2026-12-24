@@ -424,7 +424,7 @@ namespace
             if (linkId < 0)
             {
                 const auto* quest = reinterpret_cast<const MWDialogue::Quest*>(-linkId);
-                notifyQuestClicked(std::string(quest->getName()), 0);
+                notifyQuestClicked(std::string(quest->getName()));
                 return;
             }
             notifyTopicClicked(*reinterpret_cast<const MWDialogue::Topic*>(linkId));
